@@ -1,0 +1,6 @@
+{
+  "name": "Controle Financeiro Casal Finanças",
+  "description": "Sistema completo de controle financeiro e patrimonial para o ministério de casais, com fluxo de caixa, gestão de eventos, controle de estoque de doações e relatórios em tempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
